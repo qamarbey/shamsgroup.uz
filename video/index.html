@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shams Group — AI video studio</title>
+<meta property="og:title" content="Shams Group — AI video studio">
+<meta property="og:description" content="Syomkasiz, aktyorsiz — 24 soatda tayyor video. 40+ uslub.">
+<meta property="og:image" content="https://shamsgroup.uz/video/media/01_5000yil.jpg">
+<meta name="description" content="Sun'iy intellekt bilan biznes uchun Reels va reklama videolari. 40+ uslub, 24 soatda tayyor.">
+<style>
+@font-face{font-family:Anton;src:url(media/Anton-Regular.ttf)}
+@font-face{font-family:Serif;src:url(media/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:Man;src:url(media/Manrope.ttf);font-weight:200 800}
+:root{--ink:#0B0B0C;--ink2:#141416;--ink3:#1C1C1F;--bone:#EFEBE3;--mute:#8A877F;--lime:#D7FF3A;--lilac:#B9A7FF;--line:rgba(239,235,227,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font-family:Man,-apple-system,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:50;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.anton{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em;line-height:.88}
+.serif{font-family:Serif,Georgia,serif;font-style:italic;font-weight:400}
+.lime{color:var(--lime)} .lilac{color:var(--lilac)}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:40;padding:14px 0;background:linear-gradient(180deg,rgba(11,11,12,.92),rgba(11,11,12,0))}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:Anton;font-size:22px;letter-spacing:.04em;text-transform:uppercase}
+.logo i{font-family:Serif;font-style:italic;text-transform:none;color:var(--lime);font-size:24px;letter-spacing:0;margin-left:4px}
+.rec{display:flex;align-items:center;gap:10px;font-size:13px;font-variant-numeric:tabular-nums;color:var(--mute);letter-spacing:.08em}
+.rec b{width:10px;height:10px;border-radius:50%;background:#FF3B3B;box-shadow:0 0 12px #FF3B3B;animation:bl 1.2s infinite}
+@keyframes bl{50%{opacity:.25}}
+.tg{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:var(--ink);font-weight:800;padding:12px 20px;border-radius:999px;font-size:15px;transition:transform .2s}
+.tg:hover{transform:translateY(-2px) rotate(-1deg)}
+.tg svg{width:18px;height:18px}
+/* hero */
+.hero{position:relative;min-height:min(100vh,940px);display:flex;align-items:center;overflow:hidden;padding:110px 0 60px}
+.wall{position:absolute;right:-4%;top:-10%;height:130%;width:58%;display:flex;gap:14px;transform:rotate(-7deg);opacity:.9;mask-image:linear-gradient(90deg,transparent,#000 22%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.col{flex:1;display:flex;flex-direction:column;gap:14px;animation:up 38s linear infinite}
+.col:nth-child(2){animation-duration:46s;animation-direction:reverse}
+.col:nth-child(3){animation-duration:42s}
+@keyframes up{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.col video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#111;filter:saturate(1.05)}
+.hero .txt{position:relative;z-index:2;max-width:760px}
+.chip{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);background:rgba(11,11,12,.6);backdrop-filter:blur(8px)}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+h1{margin:26px 0 22px}
+h1 .a{display:block;font-size:clamp(84px,15vw,210px)}
+h1 .s{display:block;font-size:clamp(44px,7vw,92px);line-height:1;margin:-4px 0 6px}
+h1 .b{display:inline-block;font-size:clamp(60px,10vw,140px);background:var(--lime);color:var(--ink);padding:.02em .14em .0em;transform:rotate(-2deg);margin-top:8px}
+.hero p{font-size:19px;color:#CFCAC0;max-width:520px;background:rgba(11,11,12,.55);backdrop-filter:blur(6px);border-radius:12px}
+.hero .cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:30px}
+.hero .cta span{color:var(--mute);font-size:14px}
+/* ticker */
+.tick{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0;background:var(--ink2)}
+.tick div{display:inline-block;animation:mq 60s linear infinite;font-family:Anton;text-transform:uppercase;font-size:30px;letter-spacing:.02em}
+.tick div span{margin:0 18px}
+.tick div em{font-family:Serif;font-style:italic;text-transform:none;color:var(--lime);font-size:32px}
+.tick.r div{animation-direction:reverse;animation-duration:70s;color:var(--lilac)}
+.tick.r div em{color:var(--bone)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* sections */
+section{padding:110px 0;position:relative}
+.lbl{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
+.lbl b{font-family:Anton;color:var(--lime);font-size:15px;letter-spacing:.08em}
+.lbl:after{content:"";flex:1;height:1px;background:var(--line)}
+h2{font-size:clamp(52px,8vw,112px)}
+h2 .serif{font-size:.78em;text-transform:none;color:var(--lilac)}
+.sub{color:#BDB8AE;max-width:620px;margin-top:18px;font-size:18px}
+/* stat */
+.stat{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
+.big{font-family:Anton;font-size:clamp(84px,14vw,200px);line-height:.85;color:var(--lime);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.big small{display:block;font-family:Serif;font-style:italic;font-size:.28em;color:var(--bone);letter-spacing:0;margin-top:14px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.mini div{background:var(--ink);padding:24px}
+.mini b{display:block;font-family:Anton;font-size:46px;line-height:1}
+.mini span{font-size:14px;color:var(--mute)}
+.fine{font-size:13px;color:var(--mute);margin-top:18px;max-width:640px}
+/* film strip */
+.strip{display:flex;gap:18px;overflow-x:auto;padding:26px 24px 30px;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--ink2);border-top:12px dashed #000;border-bottom:12px dashed #000;outline:1px solid var(--line)}
+.strip::-webkit-scrollbar{display:none}
+.work{flex:0 0 270px;scroll-snap-align:start;cursor:pointer;position:relative}
+.work .v{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:9/16;background:#000}
+.work .v img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .5s;filter:saturate(.92)}
+.work:hover .v img{transform:scale(1.05);filter:saturate(1.15)}
+.work .v:after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.9);width:68px;height:68px;border-radius:50%;background:var(--lime);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:22px;opacity:0;transition:.3s}
+.work:hover .v:after{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.tc{position:absolute;left:10px;top:10px;font-size:11px;letter-spacing:.1em;background:rgba(0,0,0,.6);padding:4px 8px;border-radius:6px;font-variant-numeric:tabular-nums;color:var(--bone)}
+.views{position:absolute;right:10px;bottom:10px;background:var(--lime);color:var(--ink);font-weight:800;font-size:13px;padding:5px 10px;border-radius:999px}
+.work h3{font-family:Anton;text-transform:uppercase;font-size:22px;line-height:1;margin-top:14px;letter-spacing:.01em}
+.work p{font-size:14px;color:var(--mute);margin-top:6px}
+.hint{font-size:13px;color:var(--mute);margin-top:14px}
+/* styles */
+.bake{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:40px}
+.tile{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:9/16;background:var(--ink3)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.07)}
+.tile span{position:absolute;left:8px;bottom:8px;right:8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:rgba(11,11,12,.72);backdrop-filter:blur(6px);padding:6px 9px;border-radius:8px}
+.tile.own span{background:var(--lilac);color:var(--ink)}
+.sublbl{font-family:Serif;font-style:italic;font-size:30px;margin:56px 0 4px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:16px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+/* timeline */
+.nle{margin-top:46px;border:1px solid var(--line);border-radius:20px;background:var(--ink2);padding:20px 20px 26px;overflow-x:auto}
+.ruler{display:grid;grid-template-columns:70px repeat(24,minmax(28px,1fr));font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums;min-width:760px}
+.ruler span{border-left:1px solid var(--line);padding-left:4px}
+.trk{display:grid;grid-template-columns:70px 1fr;align-items:center;margin-top:10px;min-width:760px}
+.trk>b{font-family:Anton;font-size:15px;color:var(--mute);letter-spacing:.06em}
+.lane{position:relative;height:54px;background:rgba(255,255,255,.02);border-radius:8px}
+.clip{position:absolute;top:5px;bottom:5px;border-radius:7px;padding:6px 10px;font-size:13px;font-weight:700;color:var(--ink);overflow:hidden;white-space:nowrap}
+.clip small{display:block;font-weight:500;font-size:11px;opacity:.75}
+.c1{background:var(--lime)} .c2{background:var(--lilac)} .c3{background:var(--bone)} .c4{background:#9BE7D8}
+.head{position:absolute;top:-34px;bottom:-6px;width:2px;background:#FF3B3B;left:70px;animation:ph 9s linear infinite}
+.head:before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top:9px solid #FF3B3B}
+@keyframes ph{from{left:70px}to{left:100%}}
+.nlewrap{position:relative;min-width:760px}
+/* price */
+.export{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;margin-top:46px}
+.panel{background:var(--ink2);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.panel .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase}
+.panel .bar i{width:11px;height:11px;border-radius:50%;background:#3a3a3e}
+.panel .bar i:first-child{background:#FF5F57}.panel .bar i:nth-child(2){background:#FEBC2E}.panel .bar i:nth-child(3){background:#28C840}
+.rows{padding:10px 22px 20px}
+.row{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.row:last-child{border-bottom:0}
+.row span{color:var(--mute)}
+.row b{text-align:right}
+.price{font-family:Anton;font-size:clamp(54px,7vw,88px);line-height:.9;color:var(--lime);padding:22px 22px 0}
+.price small{display:block;font-family:Man;font-size:15px;color:var(--mute);font-weight:500;margin-top:10px;line-height:1.4}
+.render{margin:22px;display:block;text-align:center;background:var(--lime);color:var(--ink);font-weight:800;padding:16px;border-radius:14px;font-size:16px}
+.alt{display:grid;gap:22px}
+.alt .panel .rows p{font-size:15px;color:#C5C0B6;padding-top:6px}
+.alt h4{font-family:Anton;text-transform:uppercase;font-size:30px;line-height:1;padding:20px 22px 0}
+.alt h4 em{font-family:Serif;font-style:italic;text-transform:none;color:var(--lilac);font-size:.85em}
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:46px}
+.why div{background:var(--ink);padding:30px 26px;transition:background .3s}
+.why div:hover{background:var(--ink3)}
+.why b{display:block;font-family:Anton;text-transform:uppercase;font-size:26px;line-height:1;margin-bottom:12px}
+.why b i{font-family:Serif;font-style:italic;text-transform:none;color:var(--lime);font-size:1.05em}
+.why span{font-size:15px;color:#BDB8AE}
+/* footer */
+footer{padding:120px 0 70px;border-top:1px solid var(--line);position:relative;overflow:hidden}
+footer .huge{font-size:clamp(90px,19vw,280px);line-height:.82}
+footer .huge .serif{text-transform:none;color:var(--lime);font-size:.62em}
+footer .end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;margin-top:40px}
+footer .end .tg{font-size:20px;padding:18px 30px}
+footer .meta{color:var(--mute);font-size:14px}
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.86);display:none;align-items:center;justify-content:center;backdrop-filter:blur(10px)}
+.modal.on{display:flex}
+.modal video{height:min(88vh,1000px);aspect-ratio:9/16;border-radius:18px;background:#000;max-width:94vw}
+.modal .x{position:absolute;top:20px;right:24px;font-size:34px;cursor:pointer;color:var(--bone)}
+@media(max-width:900px){.wall{width:100%;right:-30%;opacity:.35}.stat,.export{grid-template-columns:1fr}.bake{grid-template-columns:repeat(3,1fr)}}
+.tg .short{display:none}
+@media(max-width:520px){.tg .full{display:none}.tg .short{display:inline}nav .tg{padding:10px 14px;font-size:14px}.logo{font-size:19px}.bake{grid-template-columns:repeat(2,1fr)}.work{flex-basis:220px}.rec{display:none}}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<nav><div class="wrap">
+  <div class="logo">Shams Group<i>studio</i></div>
+  <div class="rec"><b></b>REC <span id="tc">00:00:00:00</span></div>
+  <a class="tg" href="https://t.me/shams_gr" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6 18.7 19.8c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13.5l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 3.3c.9-.3 1.6.2 1.4 1.3z"/></svg><span class="full">Telegram'da yozing</span><span class="short">Telegram</span></a>
+</div></nav>
+
+<header class="hero">
+  <div class="wall" aria-hidden="true">
+    <div class="col"></div><div class="col"></div><div class="col"></div>
+  </div>
+  <div class="wrap"><div class="txt">
+    <div class="chip"><i></i>AI video studio · Reels · reklama</div>
+    <h1 class="anton"><span class="a">Video</span><span class="s serif">syomkasiz, aktyorsiz —</span><span class="b">24 soatda</span></h1>
+    <p>Sun'iy intellekt bilan biznesingiz uchun Reels va reklama videolarini tayyorlaymiz: ssenariy, kadrlar, tabiiy ovoz, montaj. Siz faqat g'oyani aytasiz.</p>
+    <div class="cta"><a class="tg" href="https://t.me/shams_gr" target="_blank">Telegram: @shams_gr →</a><span>yoki qo'ng'iroq: +998 50 009 98 66</span></div>
+  </div></div>
+</header>
+
+<div class="tick"><div id="t1"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="lbl"><b>01</b>Natija raqamlarda</div>
+    <div class="stat reveal">
+      <div class="big"><span id="cnt" data-to="3451210">0</span><small>marta ko'rilgan — faqat o'zimizning 5 ta sahifamizdagi Reels'lar</small></div>
+      <div class="mini">
+        <div><b class="lime">40+</b><span>video uslubi</span></div>
+        <div><b>24 soat</b><span>bitta video muddati</span></div>
+        <div><b>4 til</b><span>o'zbek · rus · ingliz · polyak</span></div>
+        <div><b class="lilac">0</b><span>syomka, studiya, aktyor</span></div>
+      </div>
+    </div>
+    <p class="fine">Instagram statistikasi, 2026-yil 3-dekabr holatiga: @yaypanchasiga, @margilon.chasiga, @quvachasiga, @rishtonchasiga, @qoqon.chasiga. Mijozlarimiz sahifalaridagi ko'rishlar bu raqamga kirmagan.</p>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="lbl"><b>02</b>Ishlar</div>
+    <h2 class="anton reveal">Mijozlar <span class="serif">uchun</span></h2>
+    <p class="sub reveal">Videoni bosing — ovoz bilan ko'ring. Har biri o'z uslubida.</p>
+  </div>
+  <div class="strip" id="works" style="margin-top:40px"></div>
+  <div class="wrap"><p class="hint">← suring →</p></div>
+</section>
+
+<section style="padding-top:40px">
+  <div class="wrap">
+    <div class="lbl"><b>03</b>Chasiga tarmog'i · o'z sahifalarimiz</div>
+    <h2 class="anton reveal">Shahar tarixi <span class="serif">— millionlab ko'rish</span></h2>
+    <p class="sub reveal">Besh shahar uchun tarixiy-ilmiy sahifalar: hammasi AI bilan, syomkasiz. Raqamlar — Instagram'dagi haqiqiy ko'rishlar.</p>
+  </div>
+  <div class="strip" id="chasiga" style="margin-top:40px"></div>
+</section>
+
+<div class="tick r"><div id="t2"></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="lbl"><b>04</b>40+ uslub</div>
+    <h2 class="anton reveal">Bitta sahna <span class="serif">— istalgan uslubda</span></h2>
+    <p class="sub reveal">Namuna: "tandirdan non uzayotgan novvoy" — bir sahnaning o'zi 12 xil uslubda. Brendingizga qaysi biri mos kelsa, shunda qilamiz.</p>
+    <div class="bake" id="bake"></div>
+    <div class="sublbl reveal">…va videolarimizda ishlatgan uslublar</div>
+    <div class="bake" id="own"></div>
+    <div class="legend"><span><i style="background:rgba(11,11,12,.9);border:1px solid var(--line)"></i>uslub namunasi (AI)</span><span><i style="background:var(--lilac)"></i>bizning tayyor videolarimizdan</span></div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="lbl"><b>05</b>Jarayon</div>
+    <h2 class="anton reveal">24 soat <span class="serif">timeline'da</span></h2>
+    <p class="sub reveal">Siz g'oyani yozasiz — ertasiga tayyor video. Ssenariyni tasdiqlamaguningizcha video boshlanmaydi.</p>
+    <div class="nle reveal"><div class="nlewrap">
+      <div class="ruler" id="ruler"></div>
+      <div class="trk"><b>V2</b><div class="lane"><div class="clip c2" style="left:12%;width:20%">Ssenariy<small>hook + matn · siz tasdiqlaysiz</small></div><div class="clip c2" style="left:70%;width:20%">Grafika + subtitr<small>so'zma-so'z</small></div></div></div>
+      <div class="trk"><b>V1</b><div class="lane"><div class="clip c1" style="left:0;width:11%">Suhbat<small>15 daqiqa</small></div><div class="clip c1" style="left:33%;width:36%">Kadrlar<small>AI tasvir + harakat, uslub tanlanadi</small></div><div class="clip c1" style="left:91%;width:9%">✓ MP4</div></div></div>
+      <div class="trk"><b>A1</b><div class="lane"><div class="clip c3" style="left:33%;width:18%">Ovoz<small>o'zbek · rus · ingliz</small></div><div class="clip c4" style="left:52%;width:38%">Musiqa + effektlar<small>ovoz balansi, Instagram standarti</small></div></div></div>
+      <div class="head"></div>
+    </div></div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="lbl"><b>06</b>Narx</div>
+    <h2 class="anton reveal">Export <span class="serif">sozlamalari</span></h2>
+    <div class="export reveal">
+      <div class="panel">
+        <div class="bar"><i></i><i></i><i></i>&nbsp; Bitta video · render</div>
+        <div class="price">250 000 so'mdan<small>Mahsulot reklamasi, rasmli tushuntirish, siz gapirgan videoni montaj qilish</small></div>
+        <div class="rows">
+          <div class="row"><span>Format</span><b>Reels · TikTok · Shorts (9:16)</b></div>
+          <div class="row"><span>Davomiylik</span><b>30–60 soniya</b></div>
+          <div class="row"><span>Muddat</span><b class="lime">24 soat</b></div>
+          <div class="row"><span>Ichida</span><b>ssenariy, kadrlar, ovoz, musiqa, subtitr, post matni</b></div>
+        </div>
+        <a class="render" href="https://t.me/shams_gr" target="_blank">Render ▸ Telegram'da yozing</a>
+      </div>
+      <div class="alt">
+        <div class="panel"><div class="bar"><i></i><i></i><i></i>&nbsp; Murakkab formatlar</div><h4>Kelishiladi <em>— hajmga qarab</em></h4><div class="rows"><p>Hujjatli hikoya, sahnaviy reklama, doimiy AI qahramon, bir nechta tilda versiyalar.</p></div></div>
+        <div class="panel"><div class="bar"><i></i><i></i><i></i>&nbsp; Oylik kontent</div><h4>Alohida <em>kelishamiz</em></h4><div class="rows"><p>Har oy kontent reja tuzamiz va videolarni o'z vaqtida tayyorlab beramiz.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="lbl"><b>07</b>Nega biz</div>
+    <h2 class="anton reveal">Halol <span class="serif">aytamiz</span></h2>
+    <p class="sub reveal">AI video qiladiganlar ko'p. Farqimiz shunda:</p>
+    <div class="why reveal">
+      <div><b>Shablon <i>emas</i></b><span>Har video o'z uslubida. Yuqoridagi ishlar bir-biriga o'xshamaydi — sizniki ham boshqalarnikiga o'xshamaydi.</span></div>
+      <div><b>Tabiiy <i>ovoz</i></b><span>"Robot" ovoz emas. Talaffuzni tekshirib, tabiiy diktor ovozini tanlaymiz.</span></div>
+      <div><b>Ko'rishga <i>qurilgan</i></b><span>Birinchi 3 soniyada hook, matn tugmalar ostida qolmaydi, ovoz platforma standartida.</span></div>
+      <div><b>Video <i>+ sotuv</i></b><span>Video mijoz olib keladi, AI sotuvchimiz uni Telegram yoki Instagram'da qabul qiladi.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="huge anton">Videongizni <span class="serif">boshlaymiz?</span></div>
+    <div class="end">
+      <a class="tg" href="https://t.me/shams_gr" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6 18.7 19.8c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.3 13.5l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 3.3c.9-.3 1.6.2 1.4 1.3z"/></svg>t.me/shams_gr</a>
+      <div class="meta">Shams Group · biznes uchun AI tizimlar va kontent · +998 50 009 98 66</div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal"><span class="x" id="mx">×</span><video id="mv" controls playsinline></video></div>
+
+<script>
+const WORKS=[
+ ["media/01_5000yil","Hujjatli hikoya","\"5000 yil\" — biznes tarixi","Shams Group"],
+ ["media/03_mirteplo","Mahsulot reklamasi","Qishki tun va qozon","MIR TEPLO"],
+ ["media/04_bonvi","Hayotiy reklama","Bola va velosiped","BONVI"],
+ ["media/05_explainer","Rasmli tushuntirish","11 yil ingliz tili","Wunderkind maktabi"],
+ ["media/06_detektiv","Sahnaviy reklama","Yo'qolgan pul ishi","Shams Group"],
+ ["media/07_turkistan","Xorijiy tilda","Polyak tilida restoran","Turkistan Food, Varshava"],
+ ["media/08_burgut","AI qahramon","Brend personaji","Wunderkind maktabi"],
+ ["media/02_talkinghead","Siz gapirgan video","Telegram + AI","Shams Group"],
+];
+const CH=[
+ ["media/chasiga/pista","228 654","Bir yil pista, bir yil yong'oq","@yaypanchasiga"],
+ ["media/chasiga/shamol","135 170","Nega Yaypanda shamol ko'p?","@yaypanchasiga"],
+ ["media/chasiga/quva","130 130","Quva — vodiyning katta shahri","@quvachasiga"],
+ ["media/chasiga/rishton","127 784","Qishloq nomlarida nima bor?","@rishtonchasiga"],
+ ["media/chasiga/kaptar","122 380","Avliyoni kaptarlar qutqargan","@margilon.chasiga"],
+ ["media/chasiga/bobur","111 586","Bobur va \"mushtzan\"lar","@margilon.chasiga"],
+ ["media/chasiga/mashhad","99 163","Mahalla ostidagi qadimiy shahar","@margilon.chasiga"],
+ ["media/chasiga/dengiz","72 391","Quvada dengiz bor — rostmi?","@quvachasiga"],
+];
+const tc=i=>"00:0"+(i%10)+":"+String((i*17)%60).padStart(2,"0")+":"+String((i*7)%30).padStart(2,"0");
+const card=(w,i,views)=>`<div class="work" data-src="${w[0]}.mp4"><div class="v"><img src="${w[0]}.jpg" loading="lazy" alt=""><span class="tc">${tc(i+3)}</span>${views?`<span class="views">▶ ${w[1]}</span>`:""}</div><h3>${views?w[2]:w[2]}</h3><p>${views?w[3]:w[1]+" · "+w[3]}</p></div>`;
+document.getElementById("works").innerHTML=WORKS.map((w,i)=>card([w[0],w[1],w[2],w[3]],i,false)).join("");
+document.getElementById("chasiga").innerHTML=CH.map((w,i)=>card(w,i,true)).join("");
+const BAKE=[["01_plastilin","Plastilin"],["02_anime","Anime"],["03_3d_multfilm","3D multfilm"],["04_akvarel","Akvarel"],["05_qogoz","Qog'oz kesma"],["06_vhs","Retro VHS"],["07_neon","Neon kiberpank"],["08_izometrik","Izometrik 3D"],["09_lyuks","Lyuks reklama"],["10_piksel","Piksel art"],["11_plyonka","70-yillar plyonka"],["12_linogravyura","Linogravyura"]];
+const OWN=[["o_hujjatli","Hujjatli kino"],["o_tarixiy","Tarixiy rassomlik"],["o_komiks","Rasmli komiks"],["o_noir","Noir detektiv"],["o_fotoreal","Fotoreal reklama"],["o_hayotiy","Hayotiy hikoya"],["o_stiker","Stiker-komiks"],["o_qahramon","AI qahramon"],["o_talking","Talking-head"],["o_motion","Motion-grafika"],["o_klip","Musiqiy klip"],["o_glass","Liquid glass UI"]];
+document.getElementById("bake").innerHTML=BAKE.map(b=>`<div class="tile reveal"><img src="media/uslub/${b[0]}.jpg" loading="lazy" alt="${b[1]}" onerror="this.parentNode.remove()"><span>${b[1]}</span></div>`).join("");
+document.getElementById("own").innerHTML=OWN.map(b=>`<div class="tile own reveal"><img src="media/uslub/${b[0]}.jpg" loading="lazy" alt="${b[1]}"><span>${b[1]}</span></div>`).join("");
+// hero devori
+const LOOPS="abcdefghijkl".split("");
+document.querySelectorAll(".col").forEach((c,ci)=>{const l=LOOPS.filter((_,i)=>i%3===ci);c.innerHTML=[...l,...l].map(x=>`<video src="media/loop/${x}.mp4" autoplay muted loop playsinline></video>`).join("")});
+// tickerlar
+const S1=["Hujjatli hikoya","Mahsulot reklamasi","Anime","Plastilin","3D multfilm","Talking-head","Motion-grafika","Noir detektiv","Akvarel","Retro VHS","Piksel art","Komiks","Explainer","Musiqiy klip","Izometrik 3D","Liquid glass UI","Neon kiberpank","Qog'oz kesma","Lyuks reklama","Tarixiy rassomlik"];
+const S2=["UGC uslubi","Kinetik tipografiya","Stop-motion","Infografika","Doodle","Vintage plyonka","Linogravyura","Podkast klip","Sitkom serial","Unboxing","Oldin/keyin","Kinematik tarix","Fotoreal","Hayotiy hikoya","Brend personaji","Whiteboard","Split-screen","Krujok video","Tarix xaritasi","Dokumental intervyu"];
+const mk=a=>{const h=a.map(s=>`<span>${s}</span><em>✦</em>`).join("");return h+h};
+document.getElementById("t1").innerHTML=mk(S1);document.getElementById("t2").innerHTML=mk(S2);
+// taymkod
+const t0=Date.now();setInterval(()=>{const f=Math.floor((Date.now()-t0)/1000*30);const p=n=>String(n).padStart(2,"0");document.getElementById("tc").textContent=`${p(Math.floor(f/108000))}:${p(Math.floor(f/1800)%60)}:${p(Math.floor(f/30)%60)}:${p(f%30)}`},33);
+// timeline o'lchagich
+document.getElementById("ruler").innerHTML="<span></span>"+Array.from({length:24},(_,i)=>`<span>${String(i).padStart(2,"0")}:00</span>`).join("");
+// reveal + hisoblagich
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");if(e.target.querySelector("#cnt"))count();io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+let done=false;function count(){if(done)return;done=true;const el=document.getElementById("cnt"),to=+el.dataset.to,s=performance.now();const step=n=>{const k=Math.min(1,(n-s)/2200),e=1-Math.pow(1-k,4);el.textContent=Math.round(to*e).toLocaleString("ru-RU").replace(/,/g," ");if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+// modal
+const m=document.getElementById("modal"),mv=document.getElementById("mv");
+document.querySelectorAll(".work").forEach(w=>w.onclick=()=>{mv.src=w.dataset.src;m.classList.add("on");mv.play()});
+const close=()=>{mv.pause();mv.removeAttribute("src");m.classList.remove("on")};
+document.getElementById("mx").onclick=close;m.onclick=e=>{if(e.target===m)close()};document.onkeydown=e=>{if(e.key==="Escape")close()};
+</script>
+</body>
+</html>
